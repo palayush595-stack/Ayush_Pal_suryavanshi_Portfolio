@@ -75,8 +75,8 @@ const projects = [
     contribution: "The supplied report documents the research and evaluation framework; individual contribution details are not specified in the file.",
     takeaway: "The work connects diagnosis and evidence to practical people-management interventions, with managerial implications and MBA takeaways.",
     tools: ["Exploratory research", "Survey analysis", "Organizational behaviour", "HRM"],
-    href: "pharma/Sun%20Pharma%20Poster%20Report.pdf", linkLabel: "Read the full report",
-    posterHref: "pharma/POSTER%20SUN%20PHARMA.jpeg"
+    href: "Sun%20Pharma%20Poster%20Report.pdf", linkLabel: "Read the full report",
+    posterHref: "POSTER%20SUN%20PHARMA.jpeg"
   }
 ];
 
